@@ -1,0 +1,12 @@
+{
+  "name": "eventos-ai-master",
+  "version": "1.0.0",
+  "description": "EventOS AI - An AI-Powered Event Intelligence Platform for Mega Events",
+  "private": true,
+  "scripts": {
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build:client": "cd client && npm run build",
+    "start:server": "cd server && npm start"
+  }
+}

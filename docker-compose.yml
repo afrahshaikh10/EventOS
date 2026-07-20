@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  eventos-ai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: eventos-ai-platform
+    ports:
+      - "5000:5000"
+    environment:
+      - PORT=5000
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - OPENAI_MODEL=gpt-4o-mini
+    restart: unless-stopped
